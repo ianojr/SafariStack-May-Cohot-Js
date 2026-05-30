@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    
+    <script>
+        // Write a program that asks user for 
+        // name, age, salary, is married.
+        // Then display the output inform of a 
+        // concantinated sentence
+
+
+        let fullName = prompt("What is your name?: ");
+        let age = prompt("How old are you?: ");
+        let salary = Number(prompt("How much do you earn?: "));
+        let isMarried = prompt("Are you married? (true, false): ")
+
+        const allowance = 5000.00;
+
+        document.write(`Your name is ${fullName} and you are ${age} years old and you earn $${salary + allowance} and it is ${isMarried} that you are married!`);
+        document.write(typeof salary);
+        
+        // let name = "String";
+        // console.log(typeof name);
+        // let age = 23;
+        // console.log(typeof age)
+        // let salary = 23.00;
+        // console.log(typeof salary)
+        // let is_married = true;
+        // console.log(typeof is_married)
+
+        // let student;
+        // console.log(typeof student);
+
+        // let null_value = null;
+        // console.log(typeof null)
+    </script>
+</body>
+</html>
